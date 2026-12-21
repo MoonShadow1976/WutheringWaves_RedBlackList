@@ -139,6 +139,13 @@
     "ja": "景燃",
     "ko": "경연"
   },
+  "1213": {
+    "icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_Anna_UI.webp",
+    "en": "Anna",
+    "zh-Hans": "安娜",
+    "ja": "アンナ",
+    "ko": "안나"
+  },
   "1301": {
     "icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_kakaluo_UI.webp",
     "en": "Calcharo",
@@ -390,6 +397,13 @@
     "zh-Hans": "莉莉",
     "ja": "リリー",
     "ko": "릴리"
+  },
+  "1513": {
+    "icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_LuXiEr_UI.webp",
+    "en": "Lucielle",
+    "zh-Hans": "露希尔",
+    "ja": "ルシェル",
+    "ko": "루시엘"
   },
   "1601": {
     "icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_taohua_UI.webp",
